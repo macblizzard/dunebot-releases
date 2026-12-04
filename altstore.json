@@ -1,0 +1,54 @@
+{
+  "name": "Dunebot",
+  "identifier": "dev.dunebot.app.source",
+  "subtitle": "Your bots, on your phone",
+  "description": "Dunebot is the native client for your own bot host. Every bot (every profile) is reachable through one gateway; approvals, streaming replies and tool output appear in the conversation. Builds are unsigned and must be re-signed by your sideloading app.",
+  "iconURL": "https://raw.githubusercontent.com/macblizzard/dunebot-releases/main/icon-512.png",
+  "headerURL": "https://raw.githubusercontent.com/macblizzard/dunebot-releases/main/icon-512.png",
+  "tintColor": "#9A9AA0",
+  "featuredApps": [
+    "dev.dunebot.app.mobile"
+  ],
+  "apps": [
+    {
+      "name": "Dunebot",
+      "bundleIdentifier": "dev.dunebot.app.mobile",
+      "developerName": "Dunebot",
+      "subtitle": "Your bots, on your phone",
+      "localizedDescription": "Chats with every Dune bot, streaming replies, tool cards, inline approvals and per-device pairing.",
+      "iconURL": "https://raw.githubusercontent.com/macblizzard/dunebot-releases/main/icon-512.png",
+      "tintColor": "#9A9AA0",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.745",
+          "buildVersion": "745",
+          "date": "2026-12-04T22:11:10Z",
+          "localizedDescription": "- **The sender's copy of a bot-to-bot message names the bot it was sent to.** The card in Cody's\n  chat drew `Message to Cody` next to the route line `Cody \u2192 Anika` \u2014 the header used the sender for\n  an outgoing row. It now names the recipient (the receiver's chat still reads `Message from Cody`),\n  so the header, the route and `Anika answered` agree.",
+          "downloadURL": "https://github.com/macblizzard/dunebot-releases/releases/download/v0.1.745/Dunebot-0.1.745-b745.ipa",
+          "size": 7303801,
+          "minOSVersion": "17.0",
+          "sha256": "1dc61d2ca4dbcc34727d061f3634868801a06c43d2620e614d56ef2eeac3a416"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Scan the pairing code shown by your Dunebot host to connect this device.",
+          "NSLocalNetworkUsageDescription": "Dunebot connects to your own bot host over your private network."
+        }
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "Dunebot 0.1.745 (745)",
+      "identifier": "dunebot-0.1.745-745",
+      "caption": "- **The sender's copy of a bot-to-bot message names the bot it was sent to.** The card in Cody's\n  chat drew `Message to Cody` next to the route line `Cody \u2192 Anika` \u2014 the header used the sender for\n  an outgoing row. It now names the recipient (the receiver's chat still reads `Message from Cody`),\n  so the header, the route and `Anika answered` agree.",
+      "date": "2026-12-04T22:11:10Z",
+      "tintColor": "#9A9AA0"
+    }
+  ],
+  "sourceURL": "https://github.com/macblizzard/dunebot-releases/releases/latest/download/altstore.json"
+}

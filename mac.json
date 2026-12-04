@@ -1,0 +1,12 @@
+{
+  "app": "dunebot",
+  "platform": "macos",
+  "version": "0.1.745",
+  "build": "745",
+  "size": 24977010,
+  "sha256": "8c795263536618f650c8600fa4e10a9800ae9f2b9ee33e785645d99ea8efb989",
+  "url": "https://macblizzard.github.io/dunebot-releases/Dunebot-macOS-0.1.745.dmg",
+  "publishedAt": "2026-12-04T22:11:10Z",
+  "notes": "- **The sender's copy of a bot-to-bot message names the bot it was sent to.** The card in Cody's\n  chat drew `Message to Cody` next to the route line `Cody \u2192 Anika` \u2014 the header used the sender for\n  an outgoing row. It now names the recipient (the receiver's chat still reads `Message from Cody`),\n  so the header, the route and `Anika answered` agree.",
+  "minimumSystemVersion": "14.0"
+}
