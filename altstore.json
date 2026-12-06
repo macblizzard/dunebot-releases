@@ -1,0 +1,54 @@
+{
+  "name": "Dunebot",
+  "identifier": "dev.dunebot.app.source",
+  "subtitle": "Your bots, on your phone",
+  "description": "Dunebot is the native client for your own bot host. Every bot (every profile) is reachable through one gateway; approvals, streaming replies and tool output appear in the conversation. Builds are unsigned and must be re-signed by your sideloading app.",
+  "iconURL": "https://raw.githubusercontent.com/macblizzard/dunebot/main/icon-512.png",
+  "headerURL": "https://raw.githubusercontent.com/macblizzard/dunebot/main/icon-512.png",
+  "tintColor": "#9A9AA0",
+  "featuredApps": [
+    "dev.dunebot.app.mobile"
+  ],
+  "apps": [
+    {
+      "name": "Dunebot",
+      "bundleIdentifier": "dev.dunebot.app.mobile",
+      "developerName": "Dunebot",
+      "subtitle": "Your bots, on your phone",
+      "localizedDescription": "Chats with every Dune bot, streaming replies, tool cards, inline approvals and per-device pairing.",
+      "iconURL": "https://raw.githubusercontent.com/macblizzard/dunebot/main/icon-512.png",
+      "tintColor": "#9A9AA0",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.747",
+          "buildVersion": "747",
+          "date": "2026-12-06T11:06:24Z",
+          "localizedDescription": "- **A cold start no longer needs a force-quit to find the host.** The phone's first pass can run\n  before its own network (or a VPN's routes) is usable, and when both the health probe and the\n  socket failed the app reported \"not connected\", never asked for the bot list, and stayed that way\n  until it was closed and reopened. It still reports the failure at once, but now keeps asking for a\n  bounded minute and finishes the launch when the host answers; an explicit Disconnect stops the\n  retry. A host with no relay reports health's failure instead of sitting at \"connecting\", and a\n  cold start's own pass and a foreground return now share one attempt.\n\n- **A pinned bot's row opens, and its menu says Unpin.** The Mac's right-click menu was drawn from\n  the row's previous render, so a bot just pinned still offered \"Pin to top\" \u2014 pressing it unpinned\n  the bot. The row is now re-identified whenever a fact its menu draws changes, so the menu reads\n  the pin the bot has. A bot selected while its conversation never opened (a launch against a host\n  that was not up yet) can be reopened from its row instead of looking dead.",
+          "downloadURL": "https://github.com/macblizzard/dunebot/releases/download/v0.1.747/Dunebot-0.1.747-b747.ipa",
+          "size": 7309120,
+          "minOSVersion": "17.0",
+          "sha256": "591b37ff88a4e981a9b4801f2a00b8d85ed32026078f6c2e8abfd1873814a8b7"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Scan the pairing code shown by your Dunebot host to connect this device.",
+          "NSLocalNetworkUsageDescription": "Dunebot connects to your own bot host over your private network."
+        }
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "Dunebot 0.1.747 (747)",
+      "identifier": "dunebot-0.1.747-747",
+      "caption": "- **A cold start no longer needs a force-quit to find the host.** The phone's first pass can run\n  before its own network (or a VPN's routes) is usable, and when both the health probe and the\n  socket failed the app reported \"not connected\", never asked for the bot list, and stayed that way\n  until it was closed and reopened. It still reports the failure at once, but now keeps asking for a\n  bounded minute and finishes the launch when the host answers; an explicit Disconnect stops the\n  retry. A host with no relay reports health's failure instead of sitting at \"connecting\", and a\n  cold start's own pass and a foreground return now share one attempt.\n\n- **A pinned bot's row opens, and its menu says Unpin.** The Mac's right-click menu was drawn from\n  the row's previous render, so a bot just pinned still offered \"Pin to top\" \u2014 pressing it unpinned\n  the bot. The row is now re-identified whenever a fact its menu draws changes, so the menu reads\n  the pin the bot has. A bot selected while its conversation never opened (a launch against a host\n  that was not up yet) can be reopened from its row instead of looking dead.",
+      "date": "2026-12-06T11:06:24Z",
+      "tintColor": "#9A9AA0"
+    }
+  ],
+  "sourceURL": "https://github.com/macblizzard/dunebot/releases/latest/download/altstore.json"
+}
