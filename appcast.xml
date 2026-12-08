@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Dunebot</title>
+    <link>https://github.com/macblizzard/dunebot/releases/tag/v0.1.774</link>
+    <description>Dunebot for macOS</description>
+    <language>en</language>
+    <item>
+      <title>Dunebot 0.1.774</title>
+      <pubDate>Tue, 08 Dec 2026 20:03:00 +0000</pubDate>
+      <sparkle:version>774</sparkle:version>
+      <sparkle:shortVersionString>0.1.774</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/macblizzard/dunebot/releases/tag/v0.1.774</link>
+      <description>- **A streamed reply stays in view.** The transcript followed new text with one catch-up jump and<br/>  ignored that jump&#x27;s own result, so a final chunk could land under the composer while the reply was<br/>  still arriving. It keeps following until the tail settles now, without a scroll per token.<br/>- **Working notes fold into one line.** A turn&#x27;s running commentary sits behind a **Working notes ·<br/>  N updates** disclosure instead of pushing the answer down the transcript.<br/>- **Long turns read better.** Bullet markers, code labels and running-state lines use the stronger<br/>  tertiary ink rather than the dim one, and the phone&#x27;s transcript scales with Dynamic Type.<br/>- **The phone says what the reply is doing.** VoiceOver hears &quot;working&quot;, &quot;complete&quot; or &quot;waiting for<br/>  your input&quot; as it changes rather than one label that never updated.<br/>- **The code block&#x27;s copy button is thumb-sized on the phone** — a 44 × 44 point target.<br/>- **Every card stops at a 720 point column.** Tool calls, approvals, drafts and gen-UI surfaces no<br/>  longer stretch across a wide Mac window.</description>
+      <enclosure url="https://macblizzard.github.io/dunebot-releases/Dunebot-macOS-0.1.774.dmg" length="24804084" type="application/octet-stream"
+                 sparkle:edSignature="DqD2seSKRCV08FklS62cAMRSxEplNE3FpmviTxdb5ur8bM2c8rUFbaob/vqCWjUuMfclWD7UetmVJCFtS7puCQ=="/>
+    </item>
+  </channel>
+</rss>

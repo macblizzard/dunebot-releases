@@ -1,0 +1,12 @@
+{
+  "app": "dunebot",
+  "platform": "macos",
+  "version": "0.1.774",
+  "build": "774",
+  "size": 24804084,
+  "sha256": "d01678f03ae35286ac33ac38ba6f3c0df66b85fe80c76d9a4b7abb5f9505b25a",
+  "url": "https://macblizzard.github.io/dunebot-releases/Dunebot-macOS-0.1.774.dmg",
+  "publishedAt": "2026-12-08T20:03:00Z",
+  "notes": "- **A streamed reply stays in view.** The transcript followed new text with one catch-up jump and\n  ignored that jump's own result, so a final chunk could land under the composer while the reply was\n  still arriving. It keeps following until the tail settles now, without a scroll per token.\n- **Working notes fold into one line.** A turn's running commentary sits behind a **Working notes \u00b7\n  N updates** disclosure instead of pushing the answer down the transcript.\n- **Long turns read better.** Bullet markers, code labels and running-state lines use the stronger\n  tertiary ink rather than the dim one, and the phone's transcript scales with Dynamic Type.\n- **The phone says what the reply is doing.** VoiceOver hears \"working\", \"complete\" or \"waiting for\n  your input\" as it changes rather than one label that never updated.\n- **The code block's copy button is thumb-sized on the phone** \u2014 a 44 \u00d7 44 point target.\n- **Every card stops at a 720 point column.** Tool calls, approvals, drafts and gen-UI surfaces no\n  longer stretch across a wide Mac window.",
+  "minimumSystemVersion": "14.0"
+}

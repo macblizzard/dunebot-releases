@@ -1,0 +1,54 @@
+{
+  "name": "Dunebot",
+  "identifier": "dev.dunebot.app.source",
+  "subtitle": "Your bots, on your phone",
+  "description": "Dunebot is the native client for your own bot host. Every bot (every profile) is reachable through one gateway; approvals, streaming replies and tool output appear in the conversation. Builds are unsigned and must be re-signed by your sideloading app.",
+  "iconURL": "https://raw.githubusercontent.com/macblizzard/dunebot/main/icon-512.png",
+  "headerURL": "https://raw.githubusercontent.com/macblizzard/dunebot/main/icon-512.png",
+  "tintColor": "#9A9AA0",
+  "featuredApps": [
+    "dev.dunebot.app.mobile"
+  ],
+  "apps": [
+    {
+      "name": "Dunebot",
+      "bundleIdentifier": "dev.dunebot.app.mobile",
+      "developerName": "Dunebot",
+      "subtitle": "Your bots, on your phone",
+      "localizedDescription": "Chats with every Dune bot, streaming replies, tool cards, inline approvals and per-device pairing.",
+      "iconURL": "https://raw.githubusercontent.com/macblizzard/dunebot/main/icon-512.png",
+      "tintColor": "#9A9AA0",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.774",
+          "buildVersion": "774",
+          "date": "2026-12-08T20:03:00Z",
+          "localizedDescription": "- **A streamed reply stays in view.** The transcript followed new text with one catch-up jump and\n  ignored that jump's own result, so a final chunk could land under the composer while the reply was\n  still arriving. It keeps following until the tail settles now, without a scroll per token.\n- **Working notes fold into one line.** A turn's running commentary sits behind a **Working notes \u00b7\n  N updates** disclosure instead of pushing the answer down the transcript.\n- **Long turns read better.** Bullet markers, code labels and running-state lines use the stronger\n  tertiary ink rather than the dim one, and the phone's transcript scales with Dynamic Type.\n- **The phone says what the reply is doing.** VoiceOver hears \"working\", \"complete\" or \"waiting for\n  your input\" as it changes rather than one label that never updated.\n- **The code block's copy button is thumb-sized on the phone** \u2014 a 44 \u00d7 44 point target.\n- **Every card stops at a 720 point column.** Tool calls, approvals, drafts and gen-UI surfaces no\n  longer stretch across a wide Mac window.",
+          "downloadURL": "https://github.com/macblizzard/dunebot/releases/download/v0.1.774/Dunebot-0.1.774-b774.ipa",
+          "size": 7204800,
+          "minOSVersion": "17.0",
+          "sha256": "167f707317cdd62683919f027f8c9a7be0655889bb489dfba1823578fb050972"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Scan the pairing code shown by your Dunebot host to connect this device.",
+          "NSLocalNetworkUsageDescription": "Dunebot connects to your own bot host over your private network."
+        }
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "Dunebot 0.1.774 (774)",
+      "identifier": "dunebot-0.1.774-774",
+      "caption": "- **A streamed reply stays in view.** The transcript followed new text with one catch-up jump and\n  ignored that jump's own result, so a final chunk could land under the composer while the reply was\n  still arriving. It keeps following until the tail settles now, without a scroll per token.\n- **Working notes fold into one line.** A turn's running commentary sits behind a **Working notes \u00b7\n  N updates** disclosure instead of pushing the answer down the transcript.\n- **Long turns read better.** Bullet markers, code labels and running-state lines use the stronger\n  tertiary ink rather than the dim one, and the phone's transcript scales with Dynamic Type.\n- **The phone says what the reply is doing.** VoiceOver hears \"working\", \"complete\" or \"waiting for\n  your input\" as it changes rather than one label that never updated.\n- **The code block's copy button is thumb-sized on the phone** \u2014 a 44 \u00d7 44 point target.\n- **Every card stops at a 720 point column.** Tool calls, approvals, drafts and gen-UI surfaces no\n  longer stretch across a wide Mac window.",
+      "date": "2026-12-08T20:03:00Z",
+      "tintColor": "#9A9AA0"
+    }
+  ],
+  "sourceURL": "https://github.com/macblizzard/dunebot/releases/latest/download/altstore.json"
+}
