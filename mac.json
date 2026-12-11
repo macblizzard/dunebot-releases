@@ -1,9 +1,9 @@
 {
-  "version": "0.1.777",
-  "build": 777,
-  "size": 25065987,
-  "sha256": "163a30d33d01482b46032e2f5f349068a5f05dd3e8dc5ede97df33e91481dac1",
-  "url": "https://github.com/macblizzard/dunebot-releases/releases/download/v0.1.777/Dunebot-macOS-unsigned.dmg",
-  "publishedAt": "2026-12-11T18:37:50Z",
-  "notes": "- **The Live Activity wears Dunebot on black.** The lock-screen card and VoiceOver label say Dunebot, with a black background and white text in both appearances."
+  "version": "0.1.778",
+  "build": 778,
+  "size": 25070454,
+  "sha256": "a8c179f8864fa60b62c2dce92a94fe977330720983247be2134199abe17095b8",
+  "url": "https://github.com/macblizzard/dunebot-releases/releases/download/v0.1.778/Dunebot-macOS-unsigned.dmg",
+  "publishedAt": "2026-12-11T20:35:42Z",
+  "notes": "- **Markdown reads as a document in every Library.** A `.md`/`.markdown` file opened from the Mac,\n  iPhone or browser now draws headings, emphasis, lists, links, code and tables instead of a\n  monospaced dump; ordinary text, JSON, CSV and source files stay monospaced.\n- **The browser Library previews PDFs.** A PDF under 24 MB is embedded from a session-gated,\n  bot-relative route. The route serves only a recognised `.pdf` with `application/pdf` and\n  `nosniff`, and a non-PDF, malformed or oversize file is named rather than opened."
 }
