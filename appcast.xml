@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Dunebot</title>
+    <link>https://github.com/macblizzard/dunebot-releases/releases/tag/v0.1.804</link>
+    <description>Dunebot for macOS</description>
+    <language>en</language>
+    <item>
+      <title>Dunebot 0.1.804</title>
+      <pubDate>Sat, 19 Dec 2026 14:20:39 +0000</pubDate>
+      <sparkle:version>804</sparkle:version>
+      <sparkle:shortVersionString>0.1.804</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/macblizzard/dunebot-releases/releases/tag/v0.1.804</link>
+      <description>- **The live status text shimmers** — while the bot works, HQ&#x27;s luminous band (`4ch + 80` wide, leaning 15°, 200 pt/s, 2 s lap with a 0.1 s rest and the 17-stop sine falloff) sweeps across the status line: dark mode lights the glyphs, light mode dims them; waiting/failed/finished states hold still and Reduce Motion turns it off.<br/>- **No more &quot;Opening…&quot; freeze** — a row tap during or after a swipe-back always pushes its screen (re-taps on an opening row join the open in flight), and the five-minute token mint is bounded to two 5 s attempts with a foreground pre-warm, so one dead socket after a phone wake can no longer hold every request and the chat behind a 20 s stall.<br/>- **Reply alerts render inline Markdown** — bold, links and code inside `&gt; [!NOTE]`-style callouts draw formatted now.<br/>- **Fenced code keeps leading blank lines**, and iOS search only scans the visible streaming remainder (no duplicate hits).<br/>- **A late open from an earlier attempt can no longer clear a same-bot Retry.**</description>
+      <enclosure url="https://macblizzard.github.io/dunebot-releases/Dunebot-macOS-0.1.804.dmg" length="25456235" type="application/octet-stream"
+                 sparkle:edSignature="F/mV4hGM7NMrA7ypRmCjeVyGNkqL/dDWPEhOjoeVdTkBcw/Cmpkd7hj1i9fohlF55KF9WP3y9+fwA/utgQFLBg=="/>
+    </item>
+  </channel>
+</rss>

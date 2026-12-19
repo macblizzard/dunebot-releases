@@ -1,0 +1,12 @@
+{
+  "app": "dunebot",
+  "platform": "macos",
+  "version": "0.1.804",
+  "build": "804",
+  "size": 25456235,
+  "sha256": "a7e24b6dac94ffc7f78109f639996a518413b7e1add2e4c6ee1cdf8a1e1ee371",
+  "url": "https://macblizzard.github.io/dunebot-releases/Dunebot-macOS-0.1.804.dmg",
+  "publishedAt": "2026-12-19T14:20:39Z",
+  "notes": "- **The live status text shimmers** \u2014 while the bot works, HQ's luminous band (`4ch + 80` wide, leaning 15\u00b0, 200 pt/s, 2 s lap with a 0.1 s rest and the 17-stop sine falloff) sweeps across the status line: dark mode lights the glyphs, light mode dims them; waiting/failed/finished states hold still and Reduce Motion turns it off.\n- **No more \"Opening\u2026\" freeze** \u2014 a row tap during or after a swipe-back always pushes its screen (re-taps on an opening row join the open in flight), and the five-minute token mint is bounded to two 5 s attempts with a foreground pre-warm, so one dead socket after a phone wake can no longer hold every request and the chat behind a 20 s stall.\n- **Reply alerts render inline Markdown** \u2014 bold, links and code inside `> [!NOTE]`-style callouts draw formatted now.\n- **Fenced code keeps leading blank lines**, and iOS search only scans the visible streaming remainder (no duplicate hits).\n- **A late open from an earlier attempt can no longer clear a same-bot Retry.**",
+  "minimumSystemVersion": "14.0"
+}

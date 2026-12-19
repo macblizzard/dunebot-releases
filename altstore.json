@@ -1,0 +1,54 @@
+{
+  "name": "Dunebot",
+  "identifier": "dev.dunebot.app.source",
+  "subtitle": "Your bots, on your phone",
+  "description": "Dunebot is the native client for your own bot host. Every bot (every profile) is reachable through one gateway; approvals, streaming replies and tool output appear in the conversation. Builds are unsigned and must be re-signed by your sideloading app.",
+  "iconURL": "https://raw.githubusercontent.com/macblizzard/dunebot-releases/main/icon-512.png",
+  "headerURL": "https://raw.githubusercontent.com/macblizzard/dunebot-releases/main/icon-512.png",
+  "tintColor": "#9A9AA0",
+  "featuredApps": [
+    "dev.dunebot.app.mobile"
+  ],
+  "apps": [
+    {
+      "name": "Dunebot",
+      "bundleIdentifier": "dev.dunebot.app.mobile",
+      "developerName": "Dunebot",
+      "subtitle": "Your bots, on your phone",
+      "localizedDescription": "Chats with every Dune bot, streaming replies, tool cards, inline approvals and per-device pairing.",
+      "iconURL": "https://raw.githubusercontent.com/macblizzard/dunebot-releases/main/icon-512.png",
+      "tintColor": "#9A9AA0",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.804",
+          "buildVersion": "804",
+          "date": "2026-12-19T14:20:39Z",
+          "localizedDescription": "- **The live status text shimmers** \u2014 while the bot works, HQ's luminous band (`4ch + 80` wide, leaning 15\u00b0, 200 pt/s, 2 s lap with a 0.1 s rest and the 17-stop sine falloff) sweeps across the status line: dark mode lights the glyphs, light mode dims them; waiting/failed/finished states hold still and Reduce Motion turns it off.\n- **No more \"Opening\u2026\" freeze** \u2014 a row tap during or after a swipe-back always pushes its screen (re-taps on an opening row join the open in flight), and the five-minute token mint is bounded to two 5 s attempts with a foreground pre-warm, so one dead socket after a phone wake can no longer hold every request and the chat behind a 20 s stall.\n- **Reply alerts render inline Markdown** \u2014 bold, links and code inside `> [!NOTE]`-style callouts draw formatted now.\n- **Fenced code keeps leading blank lines**, and iOS search only scans the visible streaming remainder (no duplicate hits).\n- **A late open from an earlier attempt can no longer clear a same-bot Retry.**",
+          "downloadURL": "https://github.com/macblizzard/dunebot-releases/releases/download/v0.1.804/Dunebot-0.1.804-b804.ipa",
+          "size": 7491696,
+          "minOSVersion": "17.0",
+          "sha256": "9354a2606329d9e34ce0c65bad73380841b2465568901756503eb447fa71403b"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Scan the pairing code shown by your Dunebot host to connect this device.",
+          "NSLocalNetworkUsageDescription": "Dunebot connects to your own bot host over your private network."
+        }
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "Dunebot 0.1.804 (804)",
+      "identifier": "dunebot-0.1.804-804",
+      "caption": "- **The live status text shimmers** \u2014 while the bot works, HQ's luminous band (`4ch + 80` wide, leaning 15\u00b0, 200 pt/s, 2 s lap with a 0.1 s rest and the 17-stop sine falloff) sweeps across the status line: dark mode lights the glyphs, light mode dims them; waiting/failed/finished states hold still and Reduce Motion turns it off.\n- **No more \"Opening\u2026\" freeze** \u2014 a row tap during or after a swipe-back always pushes its screen (re-taps on an opening row join the open in flight), and the five-minute token mint is bounded to two 5 s attempts with a foreground pre-warm, so one dead socket after a phone wake can no longer hold every request and the chat behind a 20 s stall.\n- **Reply alerts render inline Markdown** \u2014 bold, links and code inside `> [!NOTE]`-style callouts draw formatted now.\n- **Fenced code keeps leading blank lines**, and iOS search only scans the visible streaming remainder (no duplicate hits).\n- **A late open from an earlier attempt can no longer clear a same-bot Retry.**",
+      "date": "2026-12-19T14:20:39Z",
+      "tintColor": "#9A9AA0"
+    }
+  ],
+  "sourceURL": "https://github.com/macblizzard/dunebot-releases/releases/latest/download/altstore.json"
+}
