@@ -1,0 +1,54 @@
+{
+  "name": "Dunebot",
+  "identifier": "dev.dunebot.app.source",
+  "subtitle": "Your bots, on your phone",
+  "description": "Dunebot is the native client for your own bot host. Every bot (every profile) is reachable through one gateway; approvals, streaming replies and tool output appear in the conversation. Builds are unsigned and must be re-signed by your sideloading app.",
+  "iconURL": "https://raw.githubusercontent.com/macblizzard/dunebot-releases/main/icon-512.png",
+  "headerURL": "https://raw.githubusercontent.com/macblizzard/dunebot-releases/main/icon-512.png",
+  "tintColor": "#9A9AA0",
+  "featuredApps": [
+    "dev.dunebot.app.mobile"
+  ],
+  "apps": [
+    {
+      "name": "Dunebot",
+      "bundleIdentifier": "dev.dunebot.app.mobile",
+      "developerName": "Dunebot",
+      "subtitle": "Your bots, on your phone",
+      "localizedDescription": "Chats with every Dune bot, streaming replies, tool cards, inline approvals and per-device pairing.",
+      "iconURL": "https://raw.githubusercontent.com/macblizzard/dunebot-releases/main/icon-512.png",
+      "tintColor": "#9A9AA0",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.838",
+          "buildVersion": "838",
+          "date": "2026-12-25T09:39:51Z",
+          "localizedDescription": "## 0.1.838\n\n- **iPhone status row always shows a word** \u2014 when no live tool call is in flight, the shared working-status line now falls back to the bot's current state word (`Working\u2026`, `Thinking\u2026`, `Analysing\u2026`, `Reading\u2026`) instead of returning an empty string, while a live tool phrase still replaces it and terminal states keep their word.\n- **Completed tools stop looking like running tools** \u2014 `AppModel.runningLiveToolIDs` exposes only live tools with `isRunning`, and the iPhone conversation and row cards use it for their running flags so a finished command run no longer keeps a spinner or \u201cRunning N commands\u2026\u201d.\n- **Crash-safe iPhone transcript row updates** \u2014 when row ids differ and common rows stay in order, changed common rows now reload the table wholesale instead of mixing `reloadRows` with insert/delete in one batch update; pure prepends and appends still use the delete/insert batch path, and empty-to-empty updates return without leaving `isApplying` set.\n\n- **Reply banners count earlier replies correctly** \u2014 the iPhone reply peek counts distinct consecutive replies from the same bot (#88), and the Mac banner counts earlier replies when replacing the visible banner (#89).\n- **Native Markdown recognizes indented and tabbed block syntax** \u2014 headings after up to three spaces (#102) and optional closing hashes (#90) are handled; indented bullets (#91), numbered steps (#93) and quotes/alert lines (#92), tabbed bullet markers (#103), and indented opening code fences (#94) interrupt paragraphs correctly; repeated and spaced dividers are recognized (#101).\n- **Native Markdown tables stay intact** \u2014 tables stop before numbered steps (#95), tilde-fenced code (#97), and tabbed bullets (#103); issue references (#100) and escaped or unmatched backticks (#98, #99) no longer break row detection or column counts.\n- **Superseded iOS transcript heights cancel cleanly** \u2014 height measurements canceled for older rows no longer hide a newer resize (#96).",
+          "downloadURL": "https://github.com/macblizzard/dunebot-releases/releases/download/v0.1.838/Dunebot-0.1.838-b838.ipa",
+          "size": 7915677,
+          "minOSVersion": "17.0",
+          "sha256": "9a92daed5c9897a56eeb35312efaef4f64bd08cdeebd60f8ff6adbf921c5e946"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Scan the pairing code shown by your Dunebot host to connect this device.",
+          "NSLocalNetworkUsageDescription": "Dunebot connects to your own bot host over your private network."
+        }
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "Dunebot 0.1.838 (838)",
+      "identifier": "dunebot-0.1.838-838",
+      "caption": "## 0.1.838\n\n- **iPhone status row always shows a word** \u2014 when no live tool call is in flight, the shared working-status line now falls back to the bot's current state word (`Working\u2026`, `Thinking\u2026`, `Analysing\u2026`, `Reading\u2026`) instead of returning an empty string, while a live tool phrase still replaces it and terminal states keep their word.\n- **Completed tools stop looking like running tools** \u2014 `AppModel.runningLiveToolIDs` exposes only live tools with `isRunning`, and the iPhone conversation and row cards use it for their running flags so a finished command run no longer keeps a spinner or \u201cRunning N commands\u2026\u201d.\n- **Crash-safe iPhone transcript row updates** \u2014 when row ids differ and common rows stay in order, changed common rows now reload the table wholesale instead of mixing `reloadRows` with insert/delete in one batch update; pure prepends and appends still use the delete/insert batch path, and empty-to-empty updates return without leaving `isApplying` set.\n\n- **Reply banners count earlier replies correctly** \u2014 the iPhone reply peek counts distinct consecutive replies from the same bot (#88), and the Mac banner counts earlier replies when replacing the visible banner (#89).\n- **Native Markdown recognizes indented and tabbed block syntax** \u2014 headings after up to three spaces (#102) and optional closing hashes (#90) are handled; indented bullets (#91), numbered steps (#93) and quotes/alert lines (#92), tabbed bullet markers (#103), and indented opening code fences (#94) interrupt paragraphs correctly; repeated and spaced dividers are recognized (#101).\n- **Native Markdown tables stay intact** \u2014 tables stop before numbered steps (#95), tilde-fenced code (#97), and tabbed bullets (#103); issue references (#100) and escaped or unmatched backticks (#98, #99) no longer break row detection or column counts.\n- **Superseded iOS transcript heights cancel cleanly** \u2014 height measurements canceled for older rows no longer hide a newer resize (#96).",
+      "date": "2026-12-25T09:39:51Z",
+      "tintColor": "#9A9AA0"
+    }
+  ],
+  "sourceURL": "https://github.com/macblizzard/dunebot-releases/releases/latest/download/altstore.json"
+}

@@ -1,0 +1,12 @@
+{
+  "app": "dunebot",
+  "platform": "macos",
+  "version": "0.1.838",
+  "build": "838",
+  "size": 26281322,
+  "sha256": "5d2dc4afa3f2f7bab78fc1ff7849cc68937473ee608a56cbbdd4be606c89c574",
+  "url": "https://macblizzard.github.io/dunebot-releases/Dunebot-macOS-0.1.838.dmg",
+  "publishedAt": "2026-12-25T09:39:51Z",
+  "notes": "## 0.1.838\n\n- **iPhone status row always shows a word** \u2014 when no live tool call is in flight, the shared working-status line now falls back to the bot's current state word (`Working\u2026`, `Thinking\u2026`, `Analysing\u2026`, `Reading\u2026`) instead of returning an empty string, while a live tool phrase still replaces it and terminal states keep their word.\n- **Completed tools stop looking like running tools** \u2014 `AppModel.runningLiveToolIDs` exposes only live tools with `isRunning`, and the iPhone conversation and row cards use it for their running flags so a finished command run no longer keeps a spinner or \u201cRunning N commands\u2026\u201d.\n- **Crash-safe iPhone transcript row updates** \u2014 when row ids differ and common rows stay in order, changed common rows now reload the table wholesale instead of mixing `reloadRows` with insert/delete in one batch update; pure prepends and appends still use the delete/insert batch path, and empty-to-empty updates return without leaving `isApplying` set.\n\n- **Reply banners count earlier replies correctly** \u2014 the iPhone reply peek counts distinct consecutive replies from the same bot (#88), and the Mac banner counts earlier replies when replacing the visible banner (#89).\n- **Native Markdown recognizes indented and tabbed block syntax** \u2014 headings after up to three spaces (#102) and optional closing hashes (#90) are handled; indented bullets (#91), numbered steps (#93) and quotes/alert lines (#92), tabbed bullet markers (#103), and indented opening code fences (#94) interrupt paragraphs correctly; repeated and spaced dividers are recognized (#101).\n- **Native Markdown tables stay intact** \u2014 tables stop before numbered steps (#95), tilde-fenced code (#97), and tabbed bullets (#103); issue references (#100) and escaped or unmatched backticks (#98, #99) no longer break row detection or column counts.\n- **Superseded iOS transcript heights cancel cleanly** \u2014 height measurements canceled for older rows no longer hide a newer resize (#96).",
+  "minimumSystemVersion": "14.0"
+}
