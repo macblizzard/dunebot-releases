@@ -22,14 +22,14 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "0.1.866",
-          "buildVersion": "866",
-          "date": "2026-12-30T11:45:13Z",
-          "localizedDescription": "**iOS-only release.** macOS remains at 0.1.848; no Mac build is part of this cut. The published host and web release remains `duned 0.11.70`.\n\n- **Unsent draft protection** \u2014 editing or retrying a queued message now refuses before deleting the host row when a different unsent draft is in the composer; chat starters ask \"Replace your current draft?\" before overwriting unsent text on iPhone and Mac; navigation or edits during a live-turn lookup cancel the send instead of consuming newer text; a busy-turn `409 turn_running` retry no longer clears the next draft written while the send was in flight.\n- **Browser Markdown parsing fixes (host source `duned 0.11.72`, next host cut)** \u2014 indented (1\u20133 spaces) headings render as headings; repeated, spaced and underscore thematic breaks render as rules and interrupt bullet/ordered lists; inline code at the start of a table row no longer ends the table; quotes accept `>` without a following space; repeated alignment colons stay literal instead of becoming tables; heading, quote and list rows above a table delimiter no longer become table headers; paired guillemets stay outside bare URLs; CJK sentence endings `\u3002\uff01\uff1f` stay out of bare URLs while remaining valid inside paths.",
-          "downloadURL": "https://github.com/macblizzard/dunebot-releases/releases/download/v0.1.866/Dunebot-0.1.866-b866.ipa",
-          "size": 20594550,
+          "version": "0.1.869",
+          "buildVersion": "869",
+          "date": "2026-12-31T03:19:24Z",
+          "localizedDescription": "**iOS-only release.** macOS remains at 0.1.848; no Mac build is part of this cut. The published host and web release remains `duned 0.11.72`.\n\n- **Unread count in the back pill** \u2014 the phone's chat back control is now one glass capsule: chevron alone at zero, or chevron plus the unread number (display capped at `99+`, exact count for VoiceOver). The separate second-row \"N unread\" chip is gone; the lower row only exists while compacting, and header measurement no longer invalidates when the unread count changes.\n- **Full tool-call details modal** \u2014 tapping a standalone tool card or any entry inside an expanded \"Ran N commands\" group opens a screen-owned details sheet with the complete invocation from canonical arguments, full output/result (unwrapped text plus raw JSON for exit/error fields), status, exit code, timing/notes, selectable monospaced text and Copy invocation/Copy output actions. Running, failed, cancelled and missing-data calls are inspectable with honest placeholders; the inline output preview now has its own labelled Preview/Hide preview control; group headers still expand/collapse. Live updates follow the same scoped call identity, and stale snapshots are labelled.\n- **Attachment menu fixes** \u2014 bot chat's `+` card now dismisses when tapping anywhere outside it (transcript/header overlay), when the composer gains focus, or when the draft changes. Group chat's attachment menu is now the same in-place glass card anchored above the composer's `+` button (with matching outside-tap dismissal and draft-change close) instead of a centered system `confirmationDialog`.",
+          "downloadURL": "https://github.com/macblizzard/dunebot-releases/releases/download/v0.1.869/Dunebot-0.1.869-b869.ipa",
+          "size": 20786396,
           "minOSVersion": "17.0",
-          "sha256": "be145ebf5a02ba031220592df9bfc9d87ba889e65ad9a9f45bf3c1c08f49deae"
+          "sha256": "c874f7104bf4a12d12207c63db90bbb2702bb23d63492211d6e4252031451a12"
         }
       ],
       "appPermissions": {
@@ -43,10 +43,10 @@
   ],
   "news": [
     {
-      "title": "Dunebot 0.1.866 (866)",
-      "identifier": "dunebot-0.1.866-866",
-      "caption": "**iOS-only release.** macOS remains at 0.1.848; no Mac build is part of this cut. The published host and web release remains `duned 0.11.70`.\n\n- **Unsent draft protection** \u2014 editing or retrying a queued message now refuses before deleting the host row when a different unsent draft is in the composer; chat starters ask \"Replace your current draft?\" before overwriting unsent text on iPhone and Mac; navigation or edits during a live-turn lookup cancel the send instead of consuming newer text; a busy-turn `409 turn_running` retry no longer clears the next draft written while the send was in flight.\n- **Browser Markdown parsing fixes (host source `duned 0.11.72`, next host cut)** \u2014 indented (1\u20133 spaces) headings render as headings; repeated, spaced and underscore thematic breaks render as rules and interrupt bullet/ordered lists; inline code at the start of a table row no longer ends the table; quotes accept `>` without a following space; repeated alignment colons stay literal instead of becoming tables; heading, quote and list rows above a table delimiter no longer become table headers; paired guillemets stay outside bare URLs; CJK sentence endings `\u3002\uff01\uff1f` stay out of bare URLs while remaining valid inside paths.",
-      "date": "2026-12-30T11:45:13Z",
+      "title": "Dunebot 0.1.869 (869)",
+      "identifier": "dunebot-0.1.869-869",
+      "caption": "**iOS-only release.** macOS remains at 0.1.848; no Mac build is part of this cut. The published host and web release remains `duned 0.11.72`.\n\n- **Unread count in the back pill** \u2014 the phone's chat back control is now one glass capsule: chevron alone at zero, or chevron plus the unread number (display capped at `99+`, exact count for VoiceOver). The separate second-row \"N unread\" chip is gone; the lower row only exists while compacting, and header measurement no longer invalidates when the unread count changes.\n- **Full tool-call details modal** \u2014 tapping a standalone tool card or any entry inside an expanded \"Ran N commands\" group opens a screen-owned details sheet with the complete invocation from canonical arguments, full output/result (unwrapped text plus raw JSON for exit/error fields), status, exit code, timing/notes, selectable monospaced text and Copy invocation/Copy output actions. Running, failed, cancelled and missing-data calls are inspectable with honest placeholders; the inline output preview now has its own labelled Preview/Hide preview control; group headers still expand/collapse. Live updates follow the same scoped call identity, and stale snapshots are labelled.\n- **Attachment menu fixes** \u2014 bot chat's `+` card now dismisses when tapping anywhere outside it (transcript/header overlay), when the composer gains focus, or when the draft changes. Group chat's attachment menu is now the same in-place glass card anchored above the composer's `+` button (with matching outside-tap dismissal and draft-change close) instead of a centered system `confirmationDialog`.",
+      "date": "2026-12-31T03:19:24Z",
       "tintColor": "#9A9AA0"
     }
   ],
