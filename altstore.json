@@ -22,14 +22,14 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "0.1.875",
-          "buildVersion": "875",
-          "date": "2027-01-02T11:12:10Z",
-          "localizedDescription": "**iOS release 0.1.875 (build 875); host companion `duned 0.11.75`.** macOS remains 0.1.848 (its attachment-warning fix is merged for the next Mac build).\n\n- **Quoted replies survive active-turn steering** \u2014 a message that carries a quoted reply no longer enters the text-only steering path; busy-turn recovery keeps the quote and files instead of stripping reply context, and draft/navigation guards include the quote target.\n- **Mac attachment picker reports only this batch's failures** \u2014 picking readable files no longer shows a stale earlier send error; only a file read failure or a file that failed to attach raises the alert (Mac source fix, merged for the next Mac build).\n- **Desktop/browser child processes are reaped (`duned 0.11.75`)** \u2014 detached Xvfb/VNC/Chromium/desktop children are collected by a background reaper so zombies cannot exhaust process slots; `desktopd` waits on each child independently of the session lock and runs under tini so orphaned browser/desktop grandchildren are reaped. Both the host and desktop images need rebuilding for rollout.",
-          "downloadURL": "https://github.com/macblizzard/dunebot-releases/releases/download/v0.1.875/Dunebot-0.1.875-b875.ipa",
-          "size": 20932703,
+          "version": "0.1.876",
+          "buildVersion": "876",
+          "date": "2027-01-02T12:57:44Z",
+          "localizedDescription": "**iOS release 0.1.876 (build 876); host stays `duned 0.11.75`.** macOS remains 0.1.848 (the quote-selection guard also lands in the shared app source for the next Mac build).\n\n- **Secrets vault editing is visible** \u2014 every saved secret row has a pencil button and a trailing **Edit** swipe action that open the existing rename/replace editor. The replacement field starts empty; leaving it blank preserves the stored value. Saved values are never fetched or displayed.\n- **Revoke and remove all other devices** \u2014 Paired devices now offers a confirmed batch action that refreshes the authenticated device list, verifies the current device is present and live, excludes it from every mutation, revokes other active sessions, and removes their records (including already revoked ones). Host/account changes stop the batch; failed targets remain visible and retryable; duplicate/blank IDs are ignored. Device-list reads are fenced against host/account changes and individual controls are disabled while cleanup runs.\n- **Newly selected quote survives Cancel and send** \u2014 while a cancel-and-send is waiting, selecting Reply now blocks the automatic send so the new quote isn't consumed or pointed at the wrong message; the offered text and selection stay for review.",
+          "downloadURL": "https://github.com/macblizzard/dunebot-releases/releases/download/v0.1.876/Dunebot-0.1.876-b876.ipa",
+          "size": 20982076,
           "minOSVersion": "17.0",
-          "sha256": "635aa3ca9006dd0f0ce6509aa1b7a082364d3d27f13161e8bd39fe2dddfb8f2f"
+          "sha256": "f05f9029a09d1296ecfa6ce494205a3ddee67f87fd94bc8f91597d1e44ad5601"
         }
       ],
       "appPermissions": {
@@ -43,10 +43,10 @@
   ],
   "news": [
     {
-      "title": "Dunebot 0.1.875 (875)",
-      "identifier": "dunebot-0.1.875-875",
-      "caption": "**iOS release 0.1.875 (build 875); host companion `duned 0.11.75`.** macOS remains 0.1.848 (its attachment-warning fix is merged for the next Mac build).\n\n- **Quoted replies survive active-turn steering** \u2014 a message that carries a quoted reply no longer enters the text-only steering path; busy-turn recovery keeps the quote and files instead of stripping reply context, and draft/navigation guards include the quote target.\n- **Mac attachment picker reports only this batch's failures** \u2014 picking readable files no longer shows a stale earlier send error; only a file read failure or a file that failed to attach raises the alert (Mac source fix, merged for the next Mac build).\n- **Desktop/browser child processes are reaped (`duned 0.11.75`)** \u2014 detached Xvfb/VNC/Chromium/desktop children are collected by a background reaper so zombies cannot exhaust process slots; `desktopd` waits on each child independently of the session lock and runs under tini so orphaned browser/desktop grandchildren are reaped. Both the host and desktop images need rebuilding for rollout.",
-      "date": "2027-01-02T11:12:10Z",
+      "title": "Dunebot 0.1.876 (876)",
+      "identifier": "dunebot-0.1.876-876",
+      "caption": "**iOS release 0.1.876 (build 876); host stays `duned 0.11.75`.** macOS remains 0.1.848 (the quote-selection guard also lands in the shared app source for the next Mac build).\n\n- **Secrets vault editing is visible** \u2014 every saved secret row has a pencil button and a trailing **Edit** swipe action that open the existing rename/replace editor. The replacement field starts empty; leaving it blank preserves the stored value. Saved values are never fetched or displayed.\n- **Revoke and remove all other devices** \u2014 Paired devices now offers a confirmed batch action that refreshes the authenticated device list, verifies the current device is present and live, excludes it from every mutation, revokes other active sessions, and removes their records (including already revoked ones). Host/account changes stop the batch; failed targets remain visible and retryable; duplicate/blank IDs are ignored. Device-list reads are fenced against host/account changes and individual controls are disabled while cleanup runs.\n- **Newly selected quote survives Cancel and send** \u2014 while a cancel-and-send is waiting, selecting Reply now blocks the automatic send so the new quote isn't consumed or pointed at the wrong message; the offered text and selection stay for review.",
+      "date": "2027-01-02T12:57:44Z",
       "tintColor": "#9A9AA0"
     }
   ],
