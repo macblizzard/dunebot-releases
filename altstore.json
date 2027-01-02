@@ -24,7 +24,7 @@
         {
           "version": "0.1.875",
           "buildVersion": "875",
-          "date": "2027-01-02T10:04:20Z",
+          "date": "2027-01-02T11:12:10Z",
           "localizedDescription": "**iOS release 0.1.875 (build 875); host companion `duned 0.11.75`.** macOS remains 0.1.848 (its attachment-warning fix is merged for the next Mac build).\n\n- **Quoted replies survive active-turn steering** \u2014 a message that carries a quoted reply no longer enters the text-only steering path; busy-turn recovery keeps the quote and files instead of stripping reply context, and draft/navigation guards include the quote target.\n- **Mac attachment picker reports only this batch's failures** \u2014 picking readable files no longer shows a stale earlier send error; only a file read failure or a file that failed to attach raises the alert (Mac source fix, merged for the next Mac build).\n- **Desktop/browser child processes are reaped (`duned 0.11.75`)** \u2014 detached Xvfb/VNC/Chromium/desktop children are collected by a background reaper so zombies cannot exhaust process slots; `desktopd` waits on each child independently of the session lock and runs under tini so orphaned browser/desktop grandchildren are reaped. Both the host and desktop images need rebuilding for rollout.",
           "downloadURL": "https://github.com/macblizzard/dunebot-releases/releases/download/v0.1.875/Dunebot-0.1.875-b875.ipa",
           "size": 20932703,
@@ -46,7 +46,7 @@
       "title": "Dunebot 0.1.875 (875)",
       "identifier": "dunebot-0.1.875-875",
       "caption": "**iOS release 0.1.875 (build 875); host companion `duned 0.11.75`.** macOS remains 0.1.848 (its attachment-warning fix is merged for the next Mac build).\n\n- **Quoted replies survive active-turn steering** \u2014 a message that carries a quoted reply no longer enters the text-only steering path; busy-turn recovery keeps the quote and files instead of stripping reply context, and draft/navigation guards include the quote target.\n- **Mac attachment picker reports only this batch's failures** \u2014 picking readable files no longer shows a stale earlier send error; only a file read failure or a file that failed to attach raises the alert (Mac source fix, merged for the next Mac build).\n- **Desktop/browser child processes are reaped (`duned 0.11.75`)** \u2014 detached Xvfb/VNC/Chromium/desktop children are collected by a background reaper so zombies cannot exhaust process slots; `desktopd` waits on each child independently of the session lock and runs under tini so orphaned browser/desktop grandchildren are reaped. Both the host and desktop images need rebuilding for rollout.",
-      "date": "2027-01-02T10:04:20Z",
+      "date": "2027-01-02T11:12:10Z",
       "tintColor": "#9A9AA0"
     }
   ],
