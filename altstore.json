@@ -22,24 +22,14 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "0.1.872",
-          "buildVersion": "872",
-          "date": "2027-01-02T01:45:02Z",
-          "localizedDescription": "**Consolidated iOS release.** macOS remains 0.1.848; the published host remains duned 0.11.74.\n\n- Preserve newer drafts after failed sends, uploads and corrections, including Send after and Cancel and send. Recovery stays with the originating bot and account.\n- Keep files and reply selections added during an earlier upload; only an accepted message consumes its captured files and reply. Navigation during upload cannot redirect a send to another chat.\n- Roll back failed-send activity without clearing a newer host turn. Serialize queue reconciliation with edit/delete/promote and recover queued text without discarding a newer draft.\n- Keep ordinary Atlas replies with arrows and colons attributed to Atlas; genuine inter-bot messages retain their sender.\n- Include the 870 readable notification previews and retained completion Live Activities. Preserve the accepted native frosted chat header, unread back-pill count, full tool-call detail modal and group attachments.\n\nReviewed PRs #140\u2013#148 were merged via https://github.com/macblizzard/dunebot/pull/149. Validation: 5,300 Python tests, 1,211 Swift tests, host tests/release build, iOS Debug simulator compilation and Release device archive. Physical-device smoke testing remains a user check. The IPA requires re-signing for iPhone sideloading.",
-          "downloadURL": "https://github.com/macblizzard/dunebot-releases/releases/download/v0.1.872/Dunebot-0.1.872-b872.ipa",
-          "size": 8598505,
+          "version": "0.1.875",
+          "buildVersion": "875",
+          "date": "2027-01-02T10:04:20Z",
+          "localizedDescription": "**iOS release 0.1.875 (build 875); host companion `duned 0.11.75`.** macOS remains 0.1.848 (its attachment-warning fix is merged for the next Mac build).\n\n- **Quoted replies survive active-turn steering** \u2014 a message that carries a quoted reply no longer enters the text-only steering path; busy-turn recovery keeps the quote and files instead of stripping reply context, and draft/navigation guards include the quote target.\n- **Mac attachment picker reports only this batch's failures** \u2014 picking readable files no longer shows a stale earlier send error; only a file read failure or a file that failed to attach raises the alert (Mac source fix, merged for the next Mac build).\n- **Desktop/browser child processes are reaped (`duned 0.11.75`)** \u2014 detached Xvfb/VNC/Chromium/desktop children are collected by a background reaper so zombies cannot exhaust process slots; `desktopd` waits on each child independently of the session lock and runs under tini so orphaned browser/desktop grandchildren are reaped. Both the host and desktop images need rebuilding for rollout.",
+          "downloadURL": "https://github.com/macblizzard/dunebot-releases/releases/download/v0.1.875/Dunebot-0.1.875-b875.ipa",
+          "size": 20932703,
           "minOSVersion": "17.0",
-          "sha256": "1401a90c99cb1e9030e424036df52f7465ff3d32e92b8f209ea0366ccc066bf8"
-        },
-        {
-          "version": "0.1.869",
-          "buildVersion": "869",
-          "date": "2026-12-31T03:19:24Z",
-          "localizedDescription": "**iOS-only release.** macOS remains at 0.1.848; no Mac build is part of this cut. The published host and web release remains `duned 0.11.72`.\n\n- **Unread count in the back pill** \u2014 the phone's chat back control is now one glass capsule: chevron alone at zero, or chevron plus the unread number (display capped at `99+`, exact count for VoiceOver). The separate second-row \"N unread\" chip is gone; the lower row only exists while compacting, and header measurement no longer invalidates when the unread count changes.\n- **Full tool-call details modal** \u2014 tapping a standalone tool card or any entry inside an expanded \"Ran N commands\" group opens a screen-owned details sheet with the complete invocation from canonical arguments, full output/result (unwrapped text plus raw JSON for exit/error fields), status, exit code, timing/notes, selectable monospaced text and Copy invocation/Copy output actions. Running, failed, cancelled and missing-data calls are inspectable with honest placeholders; the inline output preview now has its own labelled Preview/Hide preview control; group headers still expand/collapse. Live updates follow the same scoped call identity, and stale snapshots are labelled.\n- **Attachment menu fixes** \u2014 bot chat's `+` card now dismisses when tapping anywhere outside it (transcript/header overlay), when the composer gains focus, or when the draft changes. Group chat's attachment menu is now the same in-place glass card anchored above the composer's `+` button (with matching outside-tap dismissal and draft-change close) instead of a centered system `confirmationDialog`.",
-          "downloadURL": "https://github.com/macblizzard/dunebot-releases/releases/download/v0.1.869/Dunebot-0.1.869-b869.ipa",
-          "size": 20786396,
-          "minOSVersion": "17.0",
-          "sha256": "c874f7104bf4a12d12207c63db90bbb2702bb23d63492211d6e4252031451a12"
+          "sha256": "635aa3ca9006dd0f0ce6509aa1b7a082364d3d27f13161e8bd39fe2dddfb8f2f"
         }
       ],
       "appPermissions": {
@@ -53,10 +43,10 @@
   ],
   "news": [
     {
-      "title": "Dunebot 0.1.872 (872)",
-      "identifier": "dunebot-0.1.872-872",
-      "caption": "**Consolidated iOS release.** macOS remains 0.1.848; the published host remains duned 0.11.74.\n\n- Preserve newer drafts after failed sends, uploads and corrections, including Send after and Cancel and send. Recovery stays with the originating bot and account.\n- Keep files and reply selections added during an earlier upload; only an accepted message consumes its captured files and reply. Navigation during upload cannot redirect a send to another chat.\n- Roll back failed-send activity without clearing a newer host turn. Serialize queue reconciliation with edit/delete/promote and recover queued text without discarding a newer draft.\n- Keep ordinary Atlas replies with arrows and colons attributed to Atlas; genuine inter-bot messages retain their sender.\n- Include the 870 readable notification previews and retained completion Live Activities. Preserve the accepted native frosted chat header, unread back-pill count, full tool-call detail modal and group attachments.\n\nReviewed PRs #140\u2013#148 were merged via https://github.com/macblizzard/dunebot/pull/149. Validation: 5,300 Python tests, 1,211 Swift tests, host tests/release build, iOS Debug simulator compilation and Release device archive. Physical-device smoke testing remains a user check. The IPA requires re-signing for iPhone sideloading.",
-      "date": "2027-01-02T01:45:02Z",
+      "title": "Dunebot 0.1.875 (875)",
+      "identifier": "dunebot-0.1.875-875",
+      "caption": "**iOS release 0.1.875 (build 875); host companion `duned 0.11.75`.** macOS remains 0.1.848 (its attachment-warning fix is merged for the next Mac build).\n\n- **Quoted replies survive active-turn steering** \u2014 a message that carries a quoted reply no longer enters the text-only steering path; busy-turn recovery keeps the quote and files instead of stripping reply context, and draft/navigation guards include the quote target.\n- **Mac attachment picker reports only this batch's failures** \u2014 picking readable files no longer shows a stale earlier send error; only a file read failure or a file that failed to attach raises the alert (Mac source fix, merged for the next Mac build).\n- **Desktop/browser child processes are reaped (`duned 0.11.75`)** \u2014 detached Xvfb/VNC/Chromium/desktop children are collected by a background reaper so zombies cannot exhaust process slots; `desktopd` waits on each child independently of the session lock and runs under tini so orphaned browser/desktop grandchildren are reaped. Both the host and desktop images need rebuilding for rollout.",
+      "date": "2027-01-02T10:04:20Z",
       "tintColor": "#9A9AA0"
     }
   ],
